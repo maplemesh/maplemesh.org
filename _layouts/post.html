@@ -2,21 +2,24 @@
 layout: default
 ---
 
-<header>
-{% if site.theme_config.show_navbar == true %}
-  {% include horizontal_list.html collection=site.data.home.navbar_entries %}
-  <div class="dashed"></div>
-{% endif %}
-</header>
-
-<a href="{{ "/blog" | relative_url }}">&larr; Blog</a>
+<a class="back-link" href="{{ '/blog' | relative_url }}">&larr; Blog</a>
 <h1 class="post-title">{{ page.title }}</h1>
 {% include date_and_social_share.html %}
 {{ content }}
 
-{% if site.theme_config.show_footer == true %}
-  <footer>
-    <div class="dashed"></div>
-    {% include horizontal_list.html collection=site.data.home.footer_entries %}
-  </footer>
+{% if page.previous or page.next %}
+<nav class="post-nav" aria-label="Post navigation">
+  <div class="post-nav-prev">
+    {% if page.previous %}
+      <span class="post-nav-label">Previous</span>
+      <a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>
+    {% endif %}
+  </div>
+  <div class="post-nav-next">
+    {% if page.next %}
+      <span class="post-nav-label">Next</span>
+      <a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
 {% endif %}

@@ -1,25 +1,25 @@
 ul.horizontal-list {
   display: flex;
-  //justify-content: space-between;
-  margin-top: 0em;
-  margin-left: -40px;
   flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
 
   li {
-    display:inline;
-    margin-right: 1em;
+    display: inline;
+    margin: 0;
   }
 
   li a {
     text-decoration: none;
-    font-weight: normal
+    font-weight: normal;
   }
-
 }
 
 .card {
   padding: 1em;
-  border: 1px var(--text) solid;
+  border: 1px var(--border) solid;
   width: 11em;
   height: auto;
   text-align: center;
@@ -27,7 +27,7 @@ ul.horizontal-list {
   align-items: center;
   background-color: var(--bg-secondary);
   margin-bottom: 0.8em;
-  border-radius: 0.5em;
+  border-radius: 4px;
 
   .header {
     color: var(--links);
@@ -40,7 +40,6 @@ ul.horizontal-list {
   hr {
     margin: 0.5em 0;
   }
-
 }
 
 /* Responsive cards - one column layout on small screens */
@@ -49,7 +48,6 @@ ul.horizontal-list {
     width: 100%;
     display: block;
     margin-bottom: 1em;
-    margin-left: 1em;
     a, .header {
       font-size: 1em;
     }

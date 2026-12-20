@@ -1,0 +1,36 @@
+{% if site.theme_config.show_navbar == true %}
+<header class="site-header">
+  <div class="site-header-top">
+    <a class="site-brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/MapleMesh-outlined.png' | relative_url }}" alt="" width="34" height="34" />
+      <span>MapleMesh</span>
+    </a>
+    {% if site.theme_config.appearance_toggle %}
+      {% include toggle_theme_button.html %}
+    {% endif %}
+  </div>
+  <nav class="site-nav" aria-label="Primary">
+    {% assign current_path = page.url | remove: '.html' | remove: 'index' %}
+    <ul class="horizontal-list">
+      {% for item in site.data.home.navbar_entries %}
+        {% assign is_external = false %}
+        {% if item.url contains '://' %}
+          {% assign is_external = true %}
+        {% endif %}
+        {% assign is_active = false %}
+        {% if item.url == current_path %}
+          {% assign is_active = true %}
+        {% elsif item.url == '/blog' and page.layout == 'post' %}
+          {% assign is_active = true %}
+        {% endif %}
+        <li>
+          <a href="{{ item.url }}"{% if is_active %} class="active" aria-current="page"{% endif %}{% if is_external %} target="_blank" rel="noopener noreferrer"{% endif %}>
+            {{- item.title -}}
+            {%- if is_external -%}<span class="ext-arrow" aria-hidden="true">&#8599;</span>{%- endif -%}
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
+{% endif %}

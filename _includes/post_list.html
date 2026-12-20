@@ -1,10 +1,13 @@
 {% if site.posts.size > 0 %}
-  <ul>
-    {% for post in site.posts %}
+  <ul class="post-list">
+    {% if include.limit %}
+      {% assign posts_to_show = site.posts | slice: 0, include.limit %}
+    {% else %}
+      {% assign posts_to_show = site.posts %}
+    {% endif %}
+    {% for post in posts_to_show %}
       <li class="post-list-item">
-        <span class="home-date">
-          {{ post.date | date: site.theme_config.date_format }}»
-        </span>
+        <span class="home-date">{{ post.date | date: site.theme_config.date_format }}</span>
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
       </li>
     {% endfor %}

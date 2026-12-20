@@ -2,22 +2,51 @@
 layout: default
 ---
 
-<header>
-{% if site.theme_config.show_navbar == true %}
-  {% include horizontal_list.html collection=site.data.home.navbar_entries %}
-  <div class="dashed"></div>
-{% endif %}
+<section class="home-hero">
+  <img src="{{ '/assets/images/MapleMesh-outlined.png' | relative_url }}" alt="MapleMesh Logo" width="112" height="112" />
+  <div class="home-hero-copy">
+    <h1>{{ site.title | default: site.github.repository_name }}</h1>
+    {% if site.theme_config.show_description == true %}
+      <p class="home-description">{{ site.description }}</p>
+    {% endif %}
+    <div class="home-actions">
+      <a class="btn btn-primary" href="{{ '/GetStarted' | relative_url }}">Get Started &rarr;</a>
+      <a class="btn btn-secondary" href="https://discord.gg/dNZ9Fpm9Yr" target="_blank" rel="noopener noreferrer">Join Discord<span class="ext-arrow" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </div>
+</section>
 
-<div class="site-logo">
-  <img src="{{ "/assets/images/MapleMesh-transparent.png" | relative_url }}" alt="MapleMesh Logo" width="150" />
-</div>
-  <h1>{{ site.title | default: site.github.repository_name }}</h1>
-  {% if site.theme_config.show_description == true %}
-    <p>{{ site.description }}</p>
-  {% endif %}
-</header>
+<dl class="spec-bar" aria-label="Radio settings">
+  <div class="spec-item">
+    <dt>Protocol</dt>
+    <dd>MeshCore</dd>
+  </div>
+  <div class="spec-item">
+    <dt>Preset</dt>
+    <dd>USA/Canada (Recommended)</dd>
+  </div>
+  <div class="spec-item">
+    <dt>Radio</dt>
+    <dd>910.525 MHz &middot; 62.5 kHz &middot; SF7 &middot; CR5</dd>
+  </div>
+</dl>
 
 {{ content }}
+
+<div class="photo-strip">
+  <a class="photo-card" href="{{ '/2025/11/05/Hanging-Nodes-in-Trees.html' | relative_url }}">
+    <img src="{{ '/images/hangingnodes/hanging.webp' | relative_url }}" alt="A tree node hanging in a tree" loading="lazy" />
+    <span>Hanging Nodes in Trees</span>
+  </a>
+  <a class="photo-card" href="{{ '/2025/10/22/MWAX-Up.html' | relative_url }}">
+    <img src="{{ '/images/2025-10-23-mwax-tower.webp' | relative_url }}" alt="Picture of tower with node and other antennas on it" loading="lazy" />
+    <span>MWAX Up</span>
+  </a>
+  <a class="photo-card" href="{{ '/2025/10/26/DIY-Pocket-Node-The-JankPocket.html' | relative_url }}">
+    <img src="{{ '/images/2025-10-26-jankpocket-front.webp' | relative_url }}" alt="Picture of front of JankPocket node" loading="lazy" />
+    <span>DIY Pocket Node - The JankPocket</span>
+  </a>
+</div>
 
 {% if site.theme_config.show_projects == true %}
   <h2>{{ site.theme_config.home.title_projects }}</h2>
@@ -30,19 +59,14 @@ layout: default
 {% endif %}
 
 {% if site.theme_config.show_blog == true %}
-  <h2>{{ site.theme_config.home.title_blog }}</h2>
-  {% include post_list.html %}
+  <div class="section-heading">
+    <h2>{{ site.theme_config.home.title_blog }}</h2>
+    <a class="section-more" href="{{ '/blog' | relative_url }}">All posts &rarr;</a>
+  </div>
+  {% include post_list.html limit=5 %}
 {% endif %}
 
 {% if site.theme_config.show_old_projects == true %}
   <h2>{{ site.theme_config.home.title_old_projects }}</h2>
   {% include card_list.html collection=site.data.home.old_project_entries %}
-{% endif %}
-
-
-{% if site.theme_config.show_footer == true %}
-  <footer>
-    <div class="dashed"></div>
-    {% include horizontal_list.html collection=site.data.home.footer_entries %}
-  </footer>
 {% endif %}

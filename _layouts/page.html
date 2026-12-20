@@ -2,30 +2,4 @@
 layout: default
 ---
 
-<header>
-{% if site.theme_config.show_navbar == true %}
-  {% include horizontal_list.html collection=site.data.home.navbar_entries %}
-  <div class="dashed"></div>
-{% endif %}
-
-<div class="site-logo">
-  <img src="{{ "/assets/images/MapleMesh-transparent.png" | relative_url }}" alt="MapleMesh Logo" width="150" />
-</div>
-<!--   
-  <h1>{{ site.title | default: site.github.repository_name }}</h1>
-  {% if site.theme_config.show_description == true %}
-    <p>{{ site.description }}</p>
-  {% endif %}
-  -->
-</header>
-
 {{ content }}
-
-
-
-{% if site.theme_config.show_footer == true %}
-  <footer>
-    <div class="dashed"></div>
-    {% include horizontal_list.html collection=site.data.home.footer_entries %}
-  </footer>
-{% endif %}

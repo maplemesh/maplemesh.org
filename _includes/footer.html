@@ -1,0 +1,26 @@
+{% if site.theme_config.show_footer == true %}
+<footer class="site-footer">
+  <div class="dashed"></div>
+  <ul class="horizontal-list footer-links">
+    {% for item in site.data.home.footer_entries %}
+      {% assign is_external = false %}
+      {% if item.url contains '://' %}
+        {% assign is_external = true %}
+      {% endif %}
+      <li>
+        <a href="{{ item.url }}"{% if is_external %} target="_blank" rel="noopener noreferrer"{% endif %}>
+          {{- item.title -}}
+          {%- if is_external -%}<span class="ext-arrow" aria-hidden="true">&#8599;</span>{%- endif -%}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+  <div class="credits">
+    {%- if site.theme_config.show_copyright == true -%}
+    &copy;&nbsp;{{ "now" | date: "%Y" }}&nbsp;{{ site.author }}
+    &nbsp;&bull;&nbsp;
+    {%- endif -%}
+    Theme&nbsp;<a href="https://github.com/abhinavs/moonwalk" target="_blank" rel="noopener noreferrer">Moonwalk</a>
+  </div>
+</footer>
+{% endif %}
