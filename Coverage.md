@@ -17,19 +17,28 @@ The maps below are simulated snapshots from Fall 2025, prior to our 2026 MeshCor
 
 You can expect reliable bidirectional connectivity (>70% of messages succeed) in green areas and occasional connectivity in yellow areas. Some of our repeaters (especially the backbone repeaters) run at higher power levels (1W / 30dBm) or into high-gain antennas, so the range that you can hear MapleMesh nodes at may exceed that which you can be heard from.
 
+<div class="coverage-legend" aria-label="Map legend">
+  <span class="legend-item"><span class="legend-swatch legend-green" aria-hidden="true"></span>&gt;70% bidirectional</span>
+  <span class="legend-item"><span class="legend-swatch legend-yellow" aria-hidden="true"></span>Occasional connectivity</span>
+</div>
+
 These maps assume someone using a common, portable node operating at standard power (0.15W / 22dBm) at 1.5m / 5' above ground level. If you are transmitting at higher power, have an antenna with gain, or are significantly higher than ground level, you are likely to have connectivity even in areas the maps indicate you wouldn't otherwise.
 
 Note: these maps should **not** be interpreted as any kind of guarantee, but our tests show they at least broadly conform to reality. If you are deep in a green area and getting no connectivity, feel free to reach out.
 
 ### Current (Fall 2025)
-This is the coverage we expected to have active as of October 2025.
 
-[![Current Coverage](/images/coverage/expected-25-10-23.webp)](/images/coverage/expected-25-10-23.webp)
+<figure>
+  <a href="/images/coverage/expected-25-10-23.webp"><img src="/images/coverage/expected-25-10-23.webp" alt="Current Coverage" /></a>
+  <figcaption>This is the coverage we expected to have active as of October 2025.</figcaption>
+</figure>
 
 ### Permissed (Fall 2025)
-This is the coverage we expected to have once we installed every node we had permission for as of September 2025.
 
-[![Permissed Coverage](/images/coverage/permissed-25-09-29.webp)](/images/coverage/permissed-25-09-29.webp)
+<figure>
+  <a href="/images/coverage/permissed-25-09-29.webp"><img src="/images/coverage/permissed-25-09-29.webp" alt="Permissed Coverage" /></a>
+  <figcaption>This is the coverage we expected to have once we installed every node we had permission for as of September 2025.</figcaption>
+</figure>
 
 ## Process
 

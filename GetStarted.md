@@ -53,7 +53,9 @@ Before you can connect to MapleMesh, you’ll need:
    - The app will recognize your device and let you configure your name and radio settings.
 
 4. **Apply the Regional Radio Preset**
-   - In the app's radio settings, choose **USA/Canada (Recommended)** (`910.525 MHz`, `62.5 kHz` BW, `SF7`, `CR5`) so your radio matches the local Pacific Northwest MeshCore network.
+   <div class="callout" markdown="1">
+   In the app's radio settings, choose **USA/Canada (Recommended)** (`910.525 MHz`, `62.5 kHz` BW, `SF7`, `CR5`) so your radio matches the local Pacific Northwest MeshCore network.
+   </div>
 
 5. **Test Your Connection**
    - From the app, send an advert and try sending a message on the public channel.
@@ -66,30 +68,18 @@ Before you can connect to MapleMesh, you’ll need:
 
 Here are common options you can buy online. Prices vary by seller, and many boards ship with Meshtastic but work great once flashed to MeshCore:
 
-- [Heltec LoRa32 V4 (~$20–30)](https://heltec.org/project/wifi-lora-32-v4)
-  - Popular board with built-in screen and USB-C; a common go-to for both companions and repeaters (the older [Heltec LoRa32 V3](https://heltec.org/project/wifi-lora-32-v3/) is also supported).
-  - Pros: affordable, widely supported, easy to flash.
-  - Cons: needs a case/enclosure and battery for portable use.
-- [RAK WisBlock Starter Kit (~$20–30)](https://store.rokland.com/products/rak-wireless-wisblock-meshtastic-starter-kit)
-  - Modular kit with base + nRF52840 LoRa module (sold pre-flashed with Meshtastic; easily reflashed to MeshCore).
-  - Pros: very power-efficient, flexible for hobbyists and solar builds.
-  - Cons: requires assembly and flashing.
-- **Slim Pocket Companions (~$35–50)** — e.g., Seeed SenseCAP T1000-E or [Heltec T1](https://heltec.org/project/t1)
-  - Credit-card-sized or compact pocket radios with built-in battery and weather resistance.
-  - Pros: ready for everyday carry, long battery life.
-  - Cons: compact internal antennas have slightly less range than external whips.
-- [Heltec T096 (~$30–45)](https://heltec.org/project/t096)
-  - Affordable high-power nRF52840-based hardware popular for repeater builders.
-  - Pros: high transmit power with low idle draw.
-  - Cons: aimed more at DIY/fixed repeater deployments than beginners.
-- [WisMesh Pocket v2 All-in-One (~$90)](https://store.rokland.com/products/wismesh-pocket)
-  - Handheld with screen, external antenna, GPS, and battery.
-  - Pros: plug-and-play form factor, user-friendly.
-  - Cons: more expensive.
-- [Spec5 Trekker Delta (~$145)](https://specfive.com/products/spec5-trekker-delta)
-  - Rugged outdoor handheld, built for field use.
-  - Pros: weather-resistant, longer battery life.
-  - Cons: pricier.
+<div class="table-wrap" markdown="1">
+
+| Device | Approx. Price | Summary | Pros | Cons |
+| --- | --- | --- | --- | --- |
+| [Heltec LoRa32 V4](https://heltec.org/project/wifi-lora-32-v4) | ~$20–30 | Popular board with built-in screen and USB-C; a common go-to for both companions and repeaters (the older [Heltec LoRa32 V3](https://heltec.org/project/wifi-lora-32-v3/) is also supported). | Affordable, widely supported, easy to flash. | Needs a case/enclosure and battery for portable use. |
+| [RAK WisBlock Starter Kit](https://store.rokland.com/products/rak-wireless-wisblock-meshtastic-starter-kit) | ~$20–30 | Modular kit with base + nRF52840 LoRa module (sold pre-flashed with Meshtastic; easily reflashed to MeshCore). | Very power-efficient, flexible for hobbyists and solar builds. | Requires assembly and flashing. |
+| **Slim Pocket Companions** — e.g., Seeed SenseCAP T1000-E or [Heltec T1](https://heltec.org/project/t1) | ~$35–50 | Credit-card-sized or compact pocket radios with built-in battery and weather resistance. | Ready for everyday carry, long battery life. | Compact internal antennas have slightly less range than external whips. |
+| [Heltec T096](https://heltec.org/project/t096) | ~$30–45 | Affordable high-power nRF52840-based hardware popular for repeater builders. | High transmit power with low idle draw. | Aimed more at DIY/fixed repeater deployments than beginners. |
+| [WisMesh Pocket v2 All-in-One](https://store.rokland.com/products/wismesh-pocket) | ~$90 | Handheld with screen, external antenna, GPS, and battery. | Plug-and-play form factor, user-friendly. | More expensive. |
+| [Spec5 Trekker Delta](https://specfive.com/products/spec5-trekker-delta) | ~$145 | Rugged outdoor handheld, built for field use. | Weather-resistant, longer battery life. | Pricier. |
+
+</div>
 
 ## Quick Tips
 
