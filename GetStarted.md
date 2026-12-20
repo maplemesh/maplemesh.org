@@ -27,8 +27,8 @@ Before you can connect to MapleMesh, you’ll need:
    - This is a small, consumer-purchasable device that contains a LoRa radio chip and can run the MeshCore software.
    - Several ready-to-use and kit-based options are listed later in this guide.
 
-2. **A smartphone or computer**
-   - You’ll use this to set up your device and send/receive messages through the free MeshCore app or web tools:
+2. **A smartphone or computer for a companion radio**
+   - Use the free MeshCore app or web tools to set up a companion and send and receive messages. Standalone handhelds like the ThinkNode M9 have their own screen and keyboard.
      - [MeshCore on Google Play (Android)](https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android)
      - [MeshCore on the App Store (iOS)](https://apps.apple.com/us/app/meshcore/id6742717904)
 
@@ -37,7 +37,7 @@ Before you can connect to MapleMesh, you’ll need:
    - Check the [MapleMesh Discord](https://discord.gg/dNZ9Fpm9Yr) for any local updates or channel info.
 
 4. **A power source**
-   - Most devices include a rechargeable battery or can run from USB power.
+   - Assembled handhelds usually include a rechargeable battery. Check what’s included if you buy a bare board or kit.
 
 ## Step-by-Step Setup
 
@@ -45,39 +45,44 @@ Before you can connect to MapleMesh, you’ll need:
    Pick one of the hardware options below (see "Hardware Choices"). Make sure you choose the 915 MHz / US version.
 
 2. **Install or Confirm MeshCore Software**
-   - Some devices come with MeshCore already installed, while others ship with Meshtastic and can be easily reflashed.
-   - If yours needs MeshCore, flash **Companion** firmware (Bluetooth for phone use, or USB for computer use) using the official [MeshCore Web Flasher](https://flasher.meshcore.co.uk) or the [Mesh America Device Configurator](https://meshamerica.com/device-configurator/), which also supports popular community firmware variants.
+   - If your device needs MeshCore, select its exact model in the [MeshCore Web Flasher](https://flasher.meshcore.io/) or the [Mesh America Device Configurator](https://meshamerica.com/device-configurator/). For a personal radio, choose **Companion Bluetooth** for phone use or **Companion USB** for computer use where supported. Use **Repeater** firmware for a dedicated relay.
 
 3. **Connect Your Device**
    - Pair your radio using the MeshCore mobile app (Android or iOS) via Bluetooth, or connect by USB to your computer.
    - The app will recognize your device and let you configure your name and radio settings.
+   - On a standalone handheld, set your name and radio settings on the device.
+   - For a dedicated repeater, connect by USB and use the [MeshCore Web Config Tool](https://config.meshcore.io/) to configure it. Use a companion or standalone handheld for the connection test below.
 
 4. **Apply the Regional Radio Preset**
    <div class="callout" markdown="1">
-   In the app's radio settings, choose **USA/Canada (Recommended)** (`910.525 MHz`, `62.5 kHz` BW, `SF7`, `CR5`) so your radio matches the local Pacific Northwest MeshCore network.
+   In the radio settings, choose **USA/Canada (Recommended)** or the **USA** preset, depending on your client. Check that it sets `910.525 MHz`, `62.5 kHz` BW, `SF7`, and `CR5` to match the local mesh.
    </div>
 
 5. **Test Your Connection**
-   - From the app, send an advert and try sending a message on the public channel.
+   - Send an advert and try sending a message on the public channel.
    - If you’re in range of a MapleMesh repeater (or another local repeater), your message will hop into the network.
    - Walk around or step outside if you don't see any repeaters from indoors.
 
 ## Hardware Choices
 
-*(Lowest Cost & Most DIY → Highest Cost & Easiest to Use)*
+*From bare boards and kits to assembled radios and ready-to-use MeshCore handhelds.*
 
-Here are common options you can buy online. Prices vary by seller, and many boards ship with Meshtastic but work great once flashed to MeshCore:
+Choose **US915**, **915 MHz**, or **902–928 MHz** when the seller offers a band choice. If there’s a firmware choice, order the **MeshCore** edition. Prices are approximate in USD as of December 2026, before tax and shipping.
 
 <div class="table-wrap" markdown="1">
 
-| Device | Approx. Price | Summary | Pros | Cons |
-| --- | --- | --- | --- | --- |
-| [Heltec LoRa32 V4](https://heltec.org/project/wifi-lora-32-v4) | ~$20–30 | Popular board with built-in screen and USB-C; a common go-to for both companions and repeaters (the older [Heltec LoRa32 V3](https://heltec.org/project/wifi-lora-32-v3/) is also supported). | Affordable, widely supported, easy to flash. | Needs a case/enclosure and battery for portable use. |
-| [RAK WisBlock Starter Kit](https://store.rokland.com/products/rak-wireless-wisblock-meshtastic-starter-kit) | ~$20–30 | Modular kit with base + nRF52840 LoRa module (sold pre-flashed with Meshtastic; easily reflashed to MeshCore). | Very power-efficient, flexible for hobbyists and solar builds. | Requires assembly and flashing. |
-| **Slim Pocket Companions** — e.g., Seeed SenseCAP T1000-E or [Heltec T1](https://heltec.org/project/t1) | ~$35–50 | Credit-card-sized or compact pocket radios with built-in battery and weather resistance. | Ready for everyday carry, long battery life. | Compact internal antennas have slightly less range than external whips. |
-| [Heltec T096](https://heltec.org/project/t096) | ~$30–45 | Affordable high-power nRF52840-based hardware popular for repeater builders. | High transmit power with low idle draw. | Aimed more at DIY/fixed repeater deployments than beginners. |
-| [WisMesh Pocket v2 All-in-One](https://store.rokland.com/products/wismesh-pocket) | ~$90 | Handheld with screen, external antenna, GPS, and battery. | Plug-and-play form factor, user-friendly. | More expensive. |
-| [Spec5 Trekker Delta](https://specfive.com/products/spec5-trekker-delta) | ~$145 | Rugged outdoor handheld, built for field use. | Weather-resistant, longer battery life. | Pricier. |
+| Device | Approx. price | Good for | What setup takes |
+| --- | --- | --- | --- |
+| Heltec WiFi LoRa 32 V4.3.1 ([R2](https://heltec.org/project/wifi-lora-32-v4-r2) or [R8](https://heltec.org/project/wifi-lora-32-v4)) | $19–27 | An inexpensive DIY companion or repeater board with USB-C and a built-in screen. | Match the MeshCore firmware to your board variant. Add a case and a battery for portable use. |
+| [RAK WisBlock Starter Kit (RAK4631)](https://store.rokland.com/products/rak-wireless-wisblock-meshtastic-starter-kit) | $35 | A low-power modular companion or solar repeater build. | Assemble the kit and replace Meshtastic with the RAK4631 MeshCore build. Supply your own enclosure and battery. |
+| [Heltec Mesh Node T096](https://heltec.org/project/t096) | $31–34 | A compact DIY repeater board with low idle draw and battery and solar inputs. | Flash the T096 Repeater build and supply a weatherproof enclosure and power system for outdoor use. |
+| [RAK WisMesh High Power Booster Starter Kit](https://store.rakwireless.com/products/meshtastic-1w-lora-booster-kit-rak3401) | $39–50 | A modular repeater build with a separate radio amplifier. | Assemble, supply power and an enclosure, and flash the RAK3401 + RAK13302 Repeater build. RAK lists about 280 mW for the U.S. certified configuration. |
+| [Heltec Mesh Node T1](https://heltec.org/project/mesh-node-t1) | $40 | A card-sized phone companion with GPS, a small screen, and an IP65 case. | Flash the T1 Companion Bluetooth build and pair it with the app. |
+| [Seeed SenseCAP MeshTracker X1 for MeshCore](https://www.seeedstudio.com/SenseCAP-MeshTracker-X1-for-Meshcore-p-7047.html) | $50 | A slim phone companion with USB-C charging, dual-band GPS, and an IP66 case. | Buy the MeshCore edition and pair it with the app. |
+| [RAK WisMesh Pocket V3](https://store.rokland.com/products/wismesh-pocket-v3-ip67-waterproof-all-in-one-meshtastic-node-with-gps) | $80–85 | A handheld phone companion with a screen, GPS, an external antenna, and an IP67 case. | Ships with Meshtastic from Rokland. Flash RAK4631 Companion Bluetooth using [MeshCore v1.19.0](https://blog.meshcore.io/2026/12/03/release-1-19-0) or later for display support. |
+| [Heltec MeshTower V2](https://heltec.org/project/meshtower) | $109–129 | An assembled outdoor repeater with a solar panel, batteries, and an IP66 enclosure. | Flash the MeshTower V2 Repeater build before mounting it. |
+| [Spec5 MiniTrekker MKII](https://specfive.com/products/spec5-minitrekker-mkii) | $75–80 | A compact phone companion with GPS, a screen, and an external antenna. | Order the MeshCore firmware option. Choose the nRF52 edition for longer battery life. |
+| [Elecrow ThinkNode M9 for MeshCore](https://www.elecrow.com/thinknode-m9-meshcore-communication-terminal-with-full-keyboard-2-4inch-lcd-esp32-s3-lr1110-gps-2300mah.html) | $70–75 | Standalone messaging with a physical keyboard, a color screen, and GPS. | Order the MeshCore 915 MHz version and set the local preset on the handheld. Wi-Fi features such as automatic map downloads require a paid unlock. |
 
 </div>
 
