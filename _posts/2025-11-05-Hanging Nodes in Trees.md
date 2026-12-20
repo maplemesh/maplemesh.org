@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "Hanging Nodes in Trees"
 author: Nate
 tags: hardware
 ---
@@ -107,11 +108,11 @@ The spool is screwed to the tree's trunk or nearby stable object to anchor the r
 
 I'm using 2mm paracord because it's got plenty of strength and is lightweight enough for the fishing line to pull it up and over the tree branch.
 
-# Putting it all together and testing
+## Putting it all together and testing
 
 There are a lot of parts here, and I'm not going into all of the connections and soldering you'll need to do to get everything together. Make sure to check and double-check your connections before connecting the battery and solar panels, and put your node outside at ground level for at least a few days to monitor it and make sure it is working and sustainably gathering solar power.  
 
-# Finally: Hanging the node in a tree
+## Finally: Hanging the node in a tree
 Ah! The weather cleared up for a bit. Today's the day! Scout out a spot for your node (and make sure it's okay to put it there). The ideal location is a very tall tree with a branch sticking out that you could easily shoot a projectile over. It helps to have a clear spot on the other side so you don't lose your line if you miss.
 
 [![Tools for hanging nodes](/images/hangingnodes/tools.webp)](/images/hangingnodes/tools.webp)
@@ -144,11 +145,11 @@ The general process of hanging a node is:
 
 ... also, make note of your node's location. They can be really hard to see from the ground :D 
 
-# Appendix: Sample parts list
+## Appendix: Sample parts list
 
 There are a lot of variations of node hardware, but here's a minimal sample list that will net you a cheap solar node in a tree.
 
-## Main components
+### Main components
 - MCU: Nice!Nano compatible ProMicro nRF52840 microcontroller ($3)
 - Radio: Ebyte E22-900M30S ($10)
 - Antenna: Generic whip antenna ($5)
@@ -156,11 +157,11 @@ There are a lot of variations of node hardware, but here's a minimal sample list
 - Solar panel: Generic 10W 5V USB-C panel ($15)
 - Case/hanging hardware: 3D printed tree case, hanger, carabiners, and spool (~$3 in plastic)
 
-## Additional hardware
+### Additional hardware
 - 200ft 2mm 100-lb test paracord ($8)
 - 2x 3" wood screws ($1)
 
-## Tools
+### Tools
 - Soldering workstation
 - Drill 
 - Fishing pole w/ line

@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "MeshCore Testing"
 author: Will
 tags: [protocol, meshcore]
 ---

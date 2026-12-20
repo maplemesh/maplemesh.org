@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "Preparedness Day"
 author: Will
 tags: [community]
 ---

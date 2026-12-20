@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "DIY Pocket Node — The JankPocket"
 author: Nate
 tags: hardware
 ---
