@@ -4,7 +4,7 @@ author: Nate
 tags: hardware
 ---
 
-[![A tree node hanging in a tree](/images/hangingnodes/hanging.jpg)](/images/hangingnodes/hanging.jpg)
+[![A tree node hanging in a tree](/images/hangingnodes/hanging.webp)](/images/hangingnodes/hanging.webp)
 
 _note: I include links to products in this article but they're not affiliate links._
 
@@ -20,7 +20,7 @@ We've been spending some time developing some models and techniques to quickly, 
 
 I'm very happy with what we've developed and I'm pleased to share our findings with you!
 
-[![alt text](/images/hangingnodes/aad4.jpg)](/images/hangingnodes/aad4.jpg)
+[![Close-up of a deployed solar tree node](/images/hangingnodes/aad4.webp)](/images/hangingnodes/aad4.webp)
 
 
 ## Components
@@ -42,7 +42,7 @@ The Jank radios have an internal 5V charger that can be rigged for 500mA (2.5 wa
 
 ### Battery
 
-The battery is important to supply power to the radio at night or when there's not enough light. I like to use Lithium-ion 18650's of at least 3000mAh capacity, but make sure to size it for at least a full day's usage for your node without charging.  For lithium ion batteries specifically, make sure you get protected cells or add your own protection PCB to prevent overdischarging of the cell, which would damage it permanently. I prefer the 18650 protected button-top cells from [EBL](https://www.eblofficial.com/products/brc-18650-batteries) or [Li-ion Wholesale](https://liionwholesale.com/collections/batteries?srsltid=AfmBOoq41p4C25qv_uP8KoksiPKDFxU-4YEJGi1ME7kLrEPFR9sa2ovp&page=1&rb_snize_facet5=18650&rb_stock_status=In%20Stock&rb_product_type=Battery&rb_snize_facet4=Protected). 
+The battery is important to supply power to the radio at night or when there's not enough light. I like to use Lithium-ion 18650's of at least 3000mAh capacity, but make sure to size it for at least a full day's usage for your node without charging.  For lithium ion batteries specifically, make sure you get protected cells or add your own protection PCB to prevent overdischarging of the cell, which would damage it permanently. I prefer the 18650 protected button-top cells from [EBL](https://www.eblofficial.com/products/brc-18650-batteries) or [Li-ion Wholesale](https://liionwholesale.com/collections/batteries?page=1&rb_snize_facet5=18650&rb_stock_status=In%20Stock&rb_product_type=Battery&rb_snize_facet4=Protected). 
 
 You can also go with LiFePO4 batteries but there are fewer chargers available for them. 
 
@@ -65,7 +65,7 @@ As the solar panel generates electricity, the solar charger will safely charge t
 - Use 5-volt panel and a 5-volt charge IC. These are easy and cheap to find at higher currents (e.g. 2 amps for 10 watts). Because they're not doing power-point tracking for the solar panel, some of the energy is left on the table but it's better than a trickle charger.
 - Get a solar panel and a matching MPPT charger. This is the most expensive method because MPPT chargers cost a premium. You'll be using the maximum available energy, though.
 
-My preference is getting a 5-volt charger IC because they're cheap and adequate. We've had good results with chargers based on the [BQ25185](https://www.adafruit.com/product/6106?srsltid=AfmBOorTwpAzVACO0CRZUP6LlqJeg9s2e6HsJBvX25cfznnygk38jxbD), MCP73871, CN3163, and TP4056.
+My preference is getting a 5-volt charger IC because they're cheap and adequate. We've had good results with chargers based on the [BQ25185](https://www.adafruit.com/product/6106), MCP73871, CN3163, and TP4056.
 
 #### Boost conversion (optional)
 
@@ -76,7 +76,7 @@ Radios like the Ikoka stick and the Washtastic include boost converters already,
 We are currently doing testing on separate boost converters and will update this post with our results.
 
 ### Case
-[![CAD of the Hanging Tree Node case](/images/hangingnodes/parts.jpg)](/images/hangingnodes/parts.jpg)
+[![CAD of the Hanging Tree Node case](/images/hangingnodes/parts.webp)](/images/hangingnodes/parts.webp)
 
 The case needs to meet a few requirements:
 - Must keep water and moisture away from the sensitive electronic bits
@@ -91,17 +91,17 @@ The case has three tie points to rope to the tri-hanger, allowing the whole asse
 Download the case's 3D files here: [Hanging node 3d printed case files](https://thangs.com/designer/natetrue/3d-model/Maplemesh%20solar%20tree%20mesh%20node%20parts-1463047)
 
 ### Hanging hardware
-[![Detail of tri-wing hanger](/images/hangingnodes/hangerdetail.jpg)](/images/hangingnodes/hangerdetail.jpg)
+[![Detail of tri-wing hanger](/images/hangingnodes/hangerdetail.webp)](/images/hangingnodes/hangerdetail.webp)
 
 It's important for the node to be facing roughly south at all times. A single rope hanging from a tree won't do to keep the node oriented, so I designed a simple hanger to keep the node from rotating. The basic principle is that the main rope attaches to the center of the node, loops up over the tree branch, and comes back down loosely through the hanger's arm. It's then tied to the tree or some other static tie point, creating an A-shape that prevents rotation. The tri-hanger's arm can be moved to any of 12 angles and then locked using a T-shaped locking pin.
 
-[![A tree node hanging in a tree](/images/hangingnodes/hanging.jpg)](/images/hangingnodes/hanging.jpg)
+[![A tree node hanging in a tree](/images/hangingnodes/hanging.webp)](/images/hangingnodes/hanging.webp)
 
 The tri-hanger has three cleats to tie the three points on the case, and each rope's length is adjusted specifically to balance the node such that the antenna is pointing straight up and down. I use a piece of fishing line for the front rope that goes across the panel, to minimize any sunlight blocking.
 
 ### Anchoring hardware
 
-[![Spool of rope attached to a tree](/images/hangingnodes/spool.jpg)](/images/hangingnodes/spool.jpg)
+[![Spool of rope attached to a tree](/images/hangingnodes/spool.webp)](/images/hangingnodes/spool.webp)
 
 The spool is screwed to the tree's trunk or nearby stable object to anchor the rope. It's got a cleat on top to simplify the tying-off process and a spool to wind up excess cord. Make sure you have twice as much cord as the height you expect to hang the node.
 
@@ -114,7 +114,7 @@ There are a lot of parts here, and I'm not going into all of the connections and
 # Finally: Hanging the node in a tree
 Ah! The weather cleared up for a bit. Today's the day! Scout out a spot for your node (and make sure it's okay to put it there). The ideal location is a very tall tree with a branch sticking out that you could easily shoot a projectile over. It helps to have a clear spot on the other side so you don't lose your line if you miss.
 
-[![Tools for hanging nodes](/images/hangingnodes/tools.jpg)](/images/hangingnodes/tools.jpg)
+[![Tools for hanging nodes](/images/hangingnodes/tools.webp)](/images/hangingnodes/tools.webp)
 
 Here's what I bring with me to hang a node:
 - A bow and arrow. I've modified my arrows to be foam-tipped for safety. You could also use a slingshot, or crossbow, or potato gun, or just tape a rock to the rope and throw it. Get creative!
@@ -126,7 +126,7 @@ Here's what I bring with me to hang a node:
 - 200 feet of 2-mm paracord
 - The node and spool, of course
 
-[![View of a node in a tree](/images/hangingnodes/intree.jpg)](/images/hangingnodes/intree.jpg)
+[![View of a node in a tree](/images/hangingnodes/intree.webp)](/images/hangingnodes/intree.webp)
 
 The general process of hanging a node is:
 - Find a spot

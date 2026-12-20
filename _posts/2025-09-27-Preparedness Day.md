@@ -1,7 +1,7 @@
 ---
 layout: post
-author: William
-tags: 
+author: Will
+tags: [community]
 ---
 
 We now have a logo, motto, and web presence for MapleMesh!
