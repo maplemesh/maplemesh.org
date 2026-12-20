@@ -2,7 +2,9 @@
 <header class="site-header">
   <div class="site-header-top">
     <a class="site-brand" href="{{ '/' | relative_url }}">
-      <img src="{{ '/assets/images/MapleMesh-outlined.png' | relative_url }}" alt="" width="34" height="34" />
+      {% unless page.layout == 'home' %}
+        <img src="{{ '/assets/images/MapleMesh-outlined.png' | relative_url }}" alt="" width="34" height="34" />
+      {% endunless %}
       <span>MapleMesh</span>
     </a>
     {% if site.theme_config.appearance_toggle %}

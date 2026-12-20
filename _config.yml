@@ -56,6 +56,12 @@ theme_config:
     title_misc_list: Details
     title_blog: Blog
     title_old_projects: Old Projects
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/MapleMesh-outlined.png
   
 # Exclude from processing.
 # The following items will not be processed, by default.
